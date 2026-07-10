@@ -22,8 +22,8 @@ alguna linea que haga que la condicion logica se deje de cumplir
 }while (condicion logica )
 */
 
-let saldo = 10000;
-
+//let saldo = 10000;
+/*
 do{
 const opcion = prompt(
   "ingresa la opcion : 1- consultas el saldo , 2- ingresar dinero  3- extraer dindero",
@@ -57,3 +57,26 @@ switch (opcion) {
     console.log("ingresaste una opcion invalidad");
 }
 }while(confirm("¿quieres realizar otra operacion?"))
+*/
+
+//bucle for
+
+/*
+for (variable con la que se inicia ejemplo let i ;condicion logica ; incrementar o decrimentar la variable de la condicion  )
+
+*/
+
+const cadena =prompt("ingresa una frase");
+const cadenaminuscula = cadena.toLowerCase();
+
+for (let caracter = 0; caracter < cadena.length; caracter++){
+  if (
+    cadenaminuscula.charAt(caracter) === "a" ||
+    cadenaminuscula.charAt(caracter) === "e" ||
+    cadenaminuscula.charAt(caracter) === "i" ||
+    cadenaminuscula.charAt(caracter) === "o" ||
+    cadenaminuscula.charAt(caracter) === "u"
+  ) {
+    document.write(cadenaminuscula.charAt(caracter));
+  }
+}
